@@ -69,16 +69,22 @@ The **Game Project Classification Standard (GPCS)** provides a transparent, mult
 
 ---
 
-## Adoption
+## Status & Testing
 
-GPCS is an open standard. Platforms, awards bodies, publishers, and studios are invited to adopt it.
+GPCS v0.5 is a **comprehensive proposal under testing**, not a finished standard. The author is piloting GPCS through an awards programme first to validate assumptions, refine criteria, and assess adoption viability.
 
-To adopt GPCS:
-1. Reference the rating criteria in your intake processes
-2. Allow projects to self-rate using the GPCS questionnaire
-3. Display GPC ratings (capacity + independence + verification) in public-facing materials
+**Current stage:** Proposal and experimental implementation
+**Seeking:** Pilot partnerships, critical feedback, and testing collaborators
 
-For adoption enquiries, see [Contributing](CONTRIBUTING.md).
+Interested stakeholders (awards bodies, grant programmes, platforms, publishers) are invited to:
+1. Review the framework and provide feedback
+2. Propose pilot implementations in your context
+3. Test the rating questionnaire with real projects
+4. Share findings to help refine the methodology
+
+**This is version 0.5** — it will evolve based on real-world evidence and community input. Success is not guaranteed; the goal is to discover whether this framework solves real problems for real stakeholders.
+
+For feedback and pilot partnership enquiries, see [Contributing](CONTRIBUTING.md).
 
 ---
 

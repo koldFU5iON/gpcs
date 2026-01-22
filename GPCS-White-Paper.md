@@ -1,9 +1,9 @@
 # Game Project Classification Standard (GPCS)
 ## A Bond-Style Rating System for Game Projects
 
-**Version:** 0.5.0
+**Version:** 0.6.0
 **Author:** Devon Stanton
-**Date:** December 2025
+**Date:** January 2026
 **License:** CC BY 4.0
 
 ---
@@ -14,7 +14,7 @@ The video game industry relies on informal labels (Indie, AA, AAA) to describe p
 
 The **Game Project Classification Standard (GPCS)** proposes a formal, bond-style rating system that rates **projects**, not studios.
 
-**Terminology:** This whitepaper defines the **Game Project Classification Standard (GPCS)**. In shorthand, the resulting per-project label is referred to as a **GPC rating** (e.g., `A/I1 — Verified — v0.5`). Drawing inspiration from financial credit ratings, GPCS uses the familiar AAA/AA/A/BBB/BB/B/C scale to indicate production capacity and resource backing. The framework evaluates contributing **sources** independently (studios, publishers, funders) and combines them into a composite project rating.
+**Terminology:** This whitepaper defines the **Game Project Classification Standard (GPCS)**. In shorthand, the resulting per-project label is referred to as a **GPC rating** (e.g., `A/I1 — Verified — v0.6`). Drawing inspiration from financial credit ratings, GPCS uses the familiar AAA/AA/A/BBB/BB/B/C scale to indicate production capacity and resource backing. The framework evaluates contributing **sources** independently (studios, publishers, funders) and combines them into a composite project rating.
 
 Rather than a single fuzzy label, projects are rated through:
 
@@ -29,7 +29,22 @@ The framework is:
 - **Non-invasive**: no sensitive financial disclosure required
 - **Project-centric**: same studio can have multiple projects with different ratings simultaneously
 
-This white paper outlines the problem, presents the framework, and invites adoption by platforms, awards bodies, publishers, and the broader industry.
+This white paper outlines the problem, presents a comprehensive framework proposal, and invites testing, feedback, critique, and experimental implementation by interested stakeholders. The author plans to pilot GPCS through an awards programme first, gathering real-world implementation data before broader industry engagement. This is version 0.6, a comprehensive proposal that will evolve based on testing experience and community feedback.
+
+---
+
+## How to Cite This Work
+
+**APA Format:**
+Stanton, D. (2026). *Game Project Classification Standard (GPCS): A Bond-Style Rating System for Game Projects* (Version 0.6). https://koldfu5ion.github.io/gpcs/
+
+**Implementation Attribution:**
+Organisations implementing GPCS should credit: "Classification system based on Devon Stanton's Game Project Classification Standard (GPCS v0.6)"
+
+**License:** This work is licensed under CC BY 4.0. You are free to adapt and implement this framework with attribution.
+
+**Feedback and Contributions:**
+The author welcomes feedback, critique, and proposals for refinement. Contact information and contribution guidelines are available at https://koldfu5ion.github.io/gpcs/
 
 ---
 
@@ -45,12 +60,12 @@ A voluntary, transparent rating system that classifies **game projects** (not st
 
 ### What It Outputs
 
-**Example GPC Rating:** `A/I1 — Verified — v0.5`
+**Example GPC Rating:** `A/I1 — Verified — v0.6`
 
 - **A**: Mid-tier production capacity (30-80 person studio, established backing)
 - **I1**: Partial independence (publisher-backed, studio retains IP)
 - **Verified**: Public evidence validated (LinkedIn, press releases, company registry)
-- **v0.5**: Framework version used for rating
+- **v0.6**: Framework version used for rating
 
 **Certificate Breakdown:**
 - Studio Source Rating: A (35-person team, 2 shipped titles, stable funding)
@@ -97,6 +112,12 @@ Awards bodies can require Verified+; grants can require Audited. Appropriate ver
 - Discovery algorithms (surface projects within peer capacity groups)
 - Differentiated developer support based on project rating
 
+### A Note for Publishers: Marketing Language vs B2B Infrastructure
+
+GPCS operates as B2B infrastructure—providing verifiable classification when precision matters. Consumer-facing marketing remains entirely within publisher control: "AAA experience," "indie darling," or "AAAA" are all fair game.
+
+The value for publishers: when every competitor claims "AAA quality," the term loses signal. A verified GPC rating provides credible backing for marketing claims, protects premium positioning from inflation, and enables strategic portfolio differentiation across tiers.
+
 ### Why This Works
 
 - **Voluntary:** No project is rated without consent
@@ -140,9 +161,15 @@ GPCS provides **context**, not **judgement**. A C-rated masterpiece is still a m
 8. [Use Cases](#8-use-cases)
 9. [Supporting Research & Comparative Analysis](#9-supporting-research--comparative-analysis)
 10. [Design Principles](#10-design-principles)
-11. [Governance & Evolution](#11-governance--evolution)
-12. [Call to Adoption](#12-call-to-adoption)
+11. [Testing and Validation](#11-testing-and-validation)
+12. [Governance & Evolution](#12-governance--evolution)
+13. [Call to Adoption](#13-call-to-adoption)
+14. [Acknowledgments](#14-acknowledgments)
+15. [References](#15-references)
 L. [Appendix A: GPC-ID Format and Lookup Rules](#appendix-a-gpc-id-format-and-lookup-rules)
+
+**Companion Documents:**
+- [Frequently Asked Questions (FAQ)](GPCS-FAQ.md) — Common questions and answers about GPCS
 
 ---
 
@@ -233,6 +260,23 @@ Current labels are static. There is no mechanism to:
 - Recognise when a studio graduates from one tier to another
 - Benchmark success relative to starting context
 - Celebrate growth without losing credibility
+
+---
+
+## 3.6 How GPCS Addresses Each Problem
+
+Before diving into the framework's technical details, here is how GPCS directly addresses each problem identified above:
+
+| Problem | GPCS Solution |
+|---------|---------------|
+| **Studios cannot position themselves accurately** | Verifiable source ratings provide clear, comparable positioning based on structural criteria (team size, infrastructure, track record), not subjective labels |
+| **Awards pit mismatched studios against each other** | Tier-based categories ensure projects compete against peers with similar resource contexts—a C-rated solo project competes with other C-rated projects, not A-rated 30-person studios |
+| **Publishers and investors lack meaningful segmentation** | Standardised source ratings enable portfolio filtering ("show me BBB-rated projects seeking AA publisher support") and punch-above-weight identification |
+| **Grant programmes struggle to define eligibility** | Clear structural criteria replace vague terms—"Eligible: C/B/BB-rated studios only" is verifiable and defensible |
+| **Press and analysts report inconsistently** | Common terminology with transparent definitions enables consistent coverage and meaningful cross-source comparison |
+| **Players lack production context** | GPC ratings communicate resource backing without requiring budget disclosure, helping players calibrate expectations |
+
+The framework that follows is designed to deliver these solutions through transparent, voluntary, and non-invasive classification.
 
 ---
 
@@ -361,7 +405,7 @@ To support searchability, registry lookups, and durable references across databa
 - Systems MUST support prefix lookup with progressive disambiguation (if multiple projects match the prefix, require additional characters until unique).
 
 **Example badge line:**
-- `GPC A/I1 • Verified ●●○ • Release • v0.5 • ID: 01JH8M3KQ4`
+- `GPC A/I1 • Verified ●●○ • Release • v0.6 • ID: 01JH8M3KQ4`
 
 
 ## 5. Source Rating Dimensions
@@ -396,7 +440,7 @@ Team size counts **core full-time equivalent (FTE) staff** dedicated to projects
 
 **Multi-project studios:** For studios working on multiple projects simultaneously, count only the headcount dedicated to the specific project being rated, not total studio headcount. If teams are shared across projects, allocate proportionally based on time/resource commitment.
 
-Studios are rated from **AAA** (200+ staff, proven track record, platform ownership or major publisher backing) down to **C** (solo developers, part-time hobbyist projects). Detailed tier definitions are provided in Section 6.
+Studios are rated from **AAA** (200+ staff, proven track record, platform ownership or major publisher backing) down to **C** (solo developers, part-time hobbyist projects). See Section 6.1 for detailed tier definitions, examples, and modifier guidance.
 
 ### 5.2 Publisher/Funder Source Ratings
 
@@ -534,7 +578,7 @@ When a project involves significant co-development:
 - **Outsourcing-heavy**: 25-person studio (BBB) uses multiple specialists (audio house, VFX studio, environment art contractor). Aggregate total external headcount (~30 people equivalent). Rate combined as: Studio BBB (50%), Aggregated co-dev BBB (20%), Publisher A (30%)
 - **Publisher internal support**: Publisher's internal support studio (100 staff, AA) handles production for 10-person concept team (BB). Rate as: Primary studio AA (publisher's team), Creative direction studio BB (concept team) treated as Other Source
 
-**Implementation Note:** Co-development rating is an evolving area. Version 0.5 recognises these scenarios and provides initial guidance. Future versions will refine based on industry feedback and real-world project submissions.
+**Implementation Note:** Co-development rating is an evolving area. Version 0.6 recognises these scenarios and provides initial guidance. Future versions will refine based on industry feedback and real-world project submissions.
 
 ### 5.4 Outcome Metrics (Post-Release)
 
@@ -688,11 +732,11 @@ Verification tiers (Unverified/Verified/Audited) apply to independence claims ju
 
 ## 6. Source Tier Definitions
 
-This section provides detailed definitions for rating studios and publishers/funders using the bond-style scale.
+This section provides the detailed tier definitions for each source type. Section 5 introduced what variables are measured; this section specifies how those variables combine into tier classifications, with real-world examples and modifier guidance.
 
 ### 6.1 Studio Source Tiers
 
-Studios are rated based on their capacity to execute projects, independent of external support.
+Each tier below specifies the typical indicators, real-world examples, and modifiers (+/-) that adjust classification at tier boundaries.
 
 #### AAA Studio
 
@@ -1063,6 +1107,8 @@ The independence marker is OPTIONAL. Projects focused solely on capacity can use
 
 ## 7. How Project Rating Works
 
+> **Quick Start:** Want to see what you'd actually fill out? Skip to **Section 7.8 Project Rating Form** — it takes under 2 minutes. The methodology below explains how your answers become a rating.
+
 ### 7.1 Rating Process Overview
 
 Projects are rated through a three-step process:
@@ -1260,7 +1306,7 @@ Projects re-submit the questionnaire whenever funding/services change so the con
 
 #### Justification for Numerical Constants
 
-The numerical mappings and constraints specified above represent **Version 0.5 defaults pending industry calibration and real-world testing (see Section 7.10)**. These values were selected based on:
+The numerical mappings and constraints specified above represent **Version 0.6 defaults pending industry calibration and real-world testing (see Section 7.10)**. These values were selected based on:
 
 **Tier score assignments (AAA=95, AA=85, A=75, etc.):**
 - 10-point intervals between major tiers create meaningful differentiation
@@ -1279,7 +1325,7 @@ The numerical mappings and constraints specified above represent **Version 0.5 d
 - Ceiling constraint prevents unrealistic downgrades: AAA publisher backing guarantees minimum AA- outcome
 - These thresholds are educated estimates subject to refinement through adoption data
 
-**Version 0.5 Status:** These constants will be validated through the structured calibration plan outlined in Section 7.10, which includes:
+**Version 0.6 Status:** These constants will be validated through the structured calibration plan outlined in Section 7.10, which includes:
 - 100-project test dataset spanning all capacity tiers
 - Expert panel review (15-20 industry professionals)
 - Systematic agreement analysis and iterative refinement
@@ -1307,7 +1353,7 @@ The standard weighting model assumes the rated studio performs the majority of d
 - Standard model may not capture total production capacity
 - **Adjustment:** Aggregate outsourcing as "co-development source" rated by total external headcount and contract scope
 
-**Implementation Note:** Co-development and outsourcing adjustments will be formalised in future versions based on industry feedback. Version 0.5 recognises these cases exist but does not prescribe exact handling. Projects with significant co-dev relationships should disclose this context in their rating submission for appropriate classification.
+**Implementation Note:** Co-development and outsourcing adjustments will be formalised in future versions based on industry feedback. Version 0.6 recognises these cases exist but does not prescribe exact handling. Projects with significant co-dev relationships should disclose this context in their rating submission for appropriate classification.
 
 #### Why This Approach?
 
@@ -1377,221 +1423,145 @@ The floor-and-ceiling model balances these concerns, reflecting industry reality
 
 ### 7.8 Project Rating Form
 
-This appendix provides the operational specification for the GPC rating process. The form below can be completed by project leads in approximately 10 minutes and contains all information required to generate a project rating.
+GPCS uses a **self-certification model**. Studios and publishers select the brackets that best describe their project, and that selection becomes the basis for classification. We trust companies to represent themselves accurately.
 
-#### Studio Information
+#### What This Is (And Isn't)
 
-**Q1. Studio Team Size (dedicated to this project)**
-Select the bracket that applies:
-- [ ] 1–4 people (C-tier indicator)
-- [ ] 5–10 people (B-tier indicator)
-- [ ] 10–15 people (BB-tier indicator)
-- [ ] 15–30 people (BBB-tier indicator)
-- [ ] 30–80 people (A-tier indicator)
-- [ ] 80–200 people (AA-tier indicator)
-- [ ] 200+ people (AAA-tier indicator)
+**This is:** A self-declaration of your project's production scale and backing, using broad brackets rather than exact figures.
 
-*Note: Count only core full-time equivalent (FTE) staff dedicated to this project. Long-term contractors (6+ months) may be included. Exclude short-term contractors, co-development partner headcount (captured separately), and shared central services teams unless primarily dedicated to this project.*
+**This is not:** An audit, due diligence, or financial disclosure. We don't ask for contracts, budgets, or sensitive business information.
 
-**Q2. Studio Infrastructure**
-Select the best description:
-- [ ] Individual workflows, no formal processes (C-tier indicator)
-- [ ] Minimal formal process, founder-driven (B-tier indicator)
-- [ ] Ad-hoc processes, generalist roles (BB-tier indicator)
-- [ ] Small departments or defined roles, some formal processes (BBB-tier indicator)
-- [ ] Departmental structure emerging, formal processes in place (A-tier indicator)
-- [ ] Full departmental structure, established production processes (AA-tier indicator)
-- [ ] Multiple departments, established pipelines, proprietary or heavily customised technology (AAA-tier indicator)
+Think of it like declaring your weight class before a competition — you pick the category that fits, and you compete in that category.
 
-**Q3. Studio Track Record**
-Select the best description:
-- [ ] No commercial releases (C/B-tier indicator)
-- [ ] Hobbyist projects or unreleased work only (B-tier indicator)
-- [ ] No shipped commercial title OR single small release (BB-tier indicator)
-- [ ] First commercial title shipped OR experienced leads with unshipped project in development (BBB-tier indicator)
-- [ ] 1–2 shipped commercial titles OR strong pedigree from AAA backgrounds (A-tier indicator)
-- [ ] Shipped multiple mid-to-large scope titles (AA-tier indicator)
-- [ ] Multiple shipped AAA titles, proven execution at scale (AAA-tier indicator)
+#### What We Store vs. Don't Store
 
-**Q4. Studio Financial Health**
-Select the best description:
-- [ ] Fully self-funded, part-time or hobbyist (C-tier indicator)
-- [ ] Self-funded from personal savings, nights-and-weekends income (B-tier indicator)
-- [ ] Self-funded with small grants or pre-sales (BB-tier indicator)
-- [ ] Independent with grants/pre-sales OR seed funding secured (BBB-tier indicator)
-- [ ] Independent with stable revenue stream OR investor-backed with multi-year runway (A-tier indicator)
-- [ ] Large independent with proven revenue stream OR wholly-owned subsidiary of major publisher (AA-tier indicator)
-- [ ] Publicly traded OR owned by platform holder or major publisher (AAA-tier indicator)
+| We Store | We Don't Store |
+|----------|----------------|
+| Bracket selection (e.g., "30-80 people, $5M-$30M") | Exact figures (e.g., "$12.7M budget, 47 FTE") |
+| Source names if disclosed (e.g., "Publisher: Devolver") | Deal terms, revenue splits, contract details |
+| Independence level (e.g., "Mostly independent") | Legal agreements or ownership documents |
+| Verification tier selected | Confidential financial records |
 
-**Q5. Studio Geographic Footprint**
-Select the best description:
-- [ ] Home-based (C/B-tier indicator)
-- [ ] Remote or home-based (B-tier indicator)
-- [ ] Remote-first or single small office (BB-tier indicator)
-- [ ] Single location, often shared workspace (BBB-tier indicator)
-- [ ] Single office, potentially co-working space or hybrid remote structure (A-tier indicator)
-- [ ] Single large office or 2–3 regional offices (AA-tier indicator)
-- [ ] Multiple offices, international presence (AAA-tier indicator)
+Your exact budget, team composition, and deal terms remain private. The certificate displays your bracket classification, not your financials.
 
-#### Publisher/Funder Information
+#### Source Registry (Pre-Rated Entities)
 
-**Q6. Is this project publisher-backed or externally funded?**
-- [ ] Yes (proceed to Q7–Q12)
-- [ ] No (skip to Q13)
+To reduce friction, GPCS maintains a registry of pre-rated sources. When a known publisher, studio, or funding body is involved, their rating is already established — you simply select them rather than re-answering detailed questions.
 
-**Q7. Development Funding Commitment**
-- [ ] Publisher fully funds development (100% budget provided)
-- [ ] Partial/milestone-based co-funding (publisher provides some development budget)
-- [ ] No development funding (services/marketing only)
+**Pre-rated sources include:**
+- **Major publishers:** Ratings based on public information (portfolio scale, typical budgets, market reach)
+- **Established studios:** Ratings based on track record and known capacity
+- **Platform programmes:** ID@Xbox, PlayStation Partners, Epic MegaGrants, etc.
+- **Grant bodies:** Film Victoria, Creative Europe, UK Games Fund, etc.
+- **Crowdfunding platforms:** Kickstarter, Fig, Patreon (rating based on amount raised)
 
-**Q8. Publisher/Funder Financial Scale**
-Select the typical budget range they support for projects like this:
-- [ ] <$10K or non-financial support only (C-tier indicator)
-- [ ] <$50K (B-tier indicator)
-- [ ] $50K–$250K (BB-tier indicator)
-- [ ] $250K–$1M (BBB-tier indicator)
-- [ ] $1M–$5M (A-tier indicator)
-- [ ] $5M–$30M (AA-tier indicator)
-- [ ] $50M+ (AAA-tier indicator)
+**For new or unlisted entities:** A more detailed form captures the information needed to establish their registry entry. Once rated, they're available for future projects.
 
-**Q9. Publisher/Funder Market Reach**
-Select the best description:
-- [ ] None or minimal (C-tier indicator)
-- [ ] None or minimal (B-tier indicator)
-- [ ] Distribution support only, minimal marketing (BB-tier indicator)
-- [ ] Digital-only, limited marketing support (BBB-tier indicator)
-- [ ] Digital-focused, regional retail possible, limited marketing budgets (A-tier indicator)
-- [ ] Strong digital distribution, selective retail presence, moderate marketing budgets (AA-tier indicator)
-- [ ] Global distribution, retail + digital, major marketing campaigns (AAA-tier indicator)
+#### Project Classification Form
 
-**Q10. Publisher/Funder Support Services & Scope**
-Select all services provided *and* indicate scope for each (Basic / Standard / Extensive):
-- [ ] Advisory only
-- [ ] Basic production support
-- [ ] QA partnerships
-- [ ] Localisation support
-- [ ] Marketing / PR support
-- [ ] Community management
-- [ ] Live operations infrastructure
-- [ ] Full production support (embedded teams, co-dev units)
-- [ ] Other specialised services (specify): __________
+The core form requires four questions. Most projects can be classified in under two minutes.
 
-**Q11. Publisher/Funder Portfolio Scale**
-Select the bracket:
-- [ ] Single project or advisory role (C/B-tier indicator)
-- [ ] 1–2 projects (BB-tier indicator)
-- [ ] 1–3 projects (BBB-tier indicator)
-- [ ] 1–5 concurrent projects (A-tier indicator)
-- [ ] 3–10 concurrent projects (AA-tier indicator)
-- [ ] Multiple concurrent AAA projects (AAA-tier indicator)
+**1. Project Scale**
 
-**Q12. Publisher Disclosure Status**
-- [ ] Named Publisher (publicly disclosed)
-- [ ] Confidential Publisher (VC-backed or undisclosed financial backing under NDA)
-- [ ] Self-Published (no publisher involved)
+Which bracket best describes this project's production scale?
 
-**Q13. IP Ownership (for Independence Marker determination)**
-Select the applicable option:
-- [ ] Studio fully owns IP
-- [ ] Studio and publisher co-own IP
-- [ ] Publisher owns IP
-- [ ] Other (platform holder, licensed IP, etc.) — specify: __________
+| Bracket | Team Size | Typical Budget | Rating |
+|---------|-----------|----------------|--------|
+| Solo / Micro | 1–4 people | <$250K | C |
+| Small | 5–15 people | $250K–$1M | B/BB |
+| Growing | 15–30 people | $1M–$5M | BBB |
+| Established | 30–80 people | $5M–$30M | A |
+| Large | 80–200 people | $30M–$100M | AA |
+| Major | 200+ people | $100M+ | AAA |
 
-*Mapping: Studio owns or co-owns → contributes to I0/I1; Publisher owns → contributes to I2/I3*
+*Select the bracket that best fits. If team size and budget suggest different brackets, select the higher of the two.*
 
-**Q14. Creative & Control Rights**
-Who has final approval over the following dimensions? (Select one per row)
+**2. External Support**
 
-| Decision Area | Studio | Publisher/Funder | Shared | Not Applicable / Other |
-|---------------|--------|------------------|--------|------------------------|
-| Core creative pillars (design, narrative, visual direction) | [ ] | [ ] | [ ] | [ ] |
-| Scope/budget changes & milestone sign-off | [ ] | [ ] | [ ] | [ ] |
-| Monetisation model & pricing | [ ] | [ ] | [ ] | [ ] |
-| Release timing & platform selection | [ ] | [ ] | [ ] | [ ] |
+Did this project receive external funding or publishing support?
 
-*If any column indicates publisher/funder control over core pillars or release, independence classification defaults to I2/I3 regardless of IP ownership.*
+- [ ] **No** — Fully self-funded → Skip to Question 4
+- [ ] **Yes — Publisher backed** → Select publisher from registry or describe
+- [ ] **Yes — Investor backed** (VC, angel) → Describe funding bracket
+- [ ] **Yes — Crowdfunded** (Kickstarter, Fig, etc.) → Amount raised bracket
+- [ ] **Yes — Grants** (government, platform, foundation) → Select from registry or describe
+- [ ] **Yes — Combination** → List all sources
 
-#### Other Sources
+*For known publishers/funders, select from the registry and their pre-rated values auto-populate. For unlisted sources, provide bracket-level details.*
 
-**Q15. Additional Support Sources**
-Select all that apply and provide amounts/details:
+**If publisher/funder selected:**
 
-Platform Holder Support:
-- [ ] ID@Xbox dev kit grant (typically rated BB-BBB)
-- [ ] PlayStation Partners support (typically rated BB-BBB)
-- [ ] Epic MegaGrant: Amount bracket: _________ (typically rated BBB-A)
-- [ ] Other platform support: _________
+What level of support did they provide for this project?
 
-Regional/Government Grants:
-- [ ] Film Victoria, Creative Europe, CMF, UK Games Fund, etc.
-- [ ] Grant amount bracket: _________ (typically rated BBB-A based on size)
+- [ ] Full funding (100% development budget)
+- [ ] Partial funding (co-funding or milestone-based)
+- [ ] Services only (marketing, QA, localisation — no development funding)
 
-Community Funding:
-- [ ] Kickstarter: Amount raised: _________
-- [ ] Patreon: Monthly amount: _________
-- [ ] Fig or other: Amount: _________
-(Typically rated B-BBB based on amount and structure)
+*This is project-specific. The same publisher may offer different deals to different projects.*
 
-Technology Partners:
-- [ ] Epic (Unreal licensing deal)
-- [ ] Unity licensing deal
-- [ ] Middleware provider support
-(Treated as modifier influence, not direct source rating)
+**3. Creative Independence**
 
-#### Worked Example Calculation
+How would you describe your creative independence on this project?
 
-**Example Project: "Starlight Venture"**
+| Selection | Description | Independence Marker |
+|-----------|-------------|---------------------|
+| **Fully independent** | We own the IP and make all creative and business decisions | I0 |
+| **Mostly independent** | External funding/publishing, but we retain creative control and own or co-own IP | I1 |
+| **Collaborative** | Shared decision-making with publisher/funder; they have approval rights on key decisions | I2 |
+| **Publisher-led** | Publisher owns IP and/or drives major creative and release decisions | I3 |
 
-**Studio Information:**
-- Q1: 30–80 people → A-tier indicator (75 points)
-- Q2: Departmental structure emerging → A-tier indicator
-- Q3: 1 shipped commercial title → A-tier indicator
-- Q4: Independent with stable revenue → A-tier indicator
-- Q5: Single office → A-tier indicator
-**Studio Rating: A (75 points)**
+**4. Additional Sources** (Optional)
 
-**Publisher Information:**
-- Q6: Yes
-- Q7: Full development funding committed
-- Q8: $5M–$30M → AA-tier indicator (85 points)
-- Q9: Strong digital, selective retail → AA-tier indicator
-- Q10: QA, localisation, marketing (Standard scope) → AA-tier indicator
-- Q11: 3–10 concurrent projects → AA-tier indicator
-- Q12: Named Publisher
-**Publisher Rating: AA (85 points)**
+List any other sources that contributed to this project:
 
-**Other Sources:**
-- Q15: Epic MegaGrant ($250K) → BBB-tier indicator (65 points)
+- Platform support (ID@Xbox, PlayStation Partners, Epic MegaGrant)
+- Government/regional grants (Film Victoria, UK Games Fund, Creative Europe)
+- Crowdfunding (Kickstarter, Fig, Patreon)
+- Technology partnerships (engine deals, middleware support)
+
+*Select from registry or add new. These are factored as supplementary sources in the rating calculation.*
+
+#### Detailed Form (For New Registry Entries)
+
+When a studio or publisher isn't in the registry, additional questions establish their profile. This only needs to be completed once — subsequent projects can reference the existing entry.
+
+**Studio Profile Questions:**
+- Team size bracket (dedicated to typical projects)
+- Track record (shipped titles, team pedigree)
+- Infrastructure level (process maturity, departmental structure)
+
+**Publisher Profile Questions:**
+- Typical budget range for projects they support
+- Market reach (distribution capability, marketing scale)
+- Portfolio scale (number of concurrent projects)
+
+These questions use the same bracket-selection approach — no exact figures required.
+
+#### Worked Example
+
+**Project: "Starlight Venture"**
+
+| Question | Response | Rating Contribution |
+|----------|----------|---------------------|
+| Project Scale | Established (30-80 people, $5M-$30M) | A (75 points) |
+| External Support | Yes — Publisher: Devolver Digital | AA (85 points, from registry) |
+| Support Level | Partial funding | Weighted at 35% |
+| Independence | Mostly independent | I1 |
+| Additional Sources | Epic MegaGrant ($250K bracket) | BBB (65 points) |
 
 **Calculation:**
-Using weighted floor-and-ceiling methodology (Section 7.3):
+1. Studio/Project: A = 75 × 0.55 = 41.25
+2. Publisher: AA = 85 × 0.35 = 29.75
+3. Grant: BBB = 65 × 0.10 = 6.5
+4. **Total: 77.5 → A rating**
 
-1. **Convert to numerical scores:**
-   - Studio: A = 75 points
-   - Publisher: AA = 85 points
-   - Grant: BBB = 65 points
+**Final Output:** `A/I1 — Self-Certified — v0.6`
 
-2. **Apply weights:**
-   - Studio: 75 × 0.55 = 41.25
-   - Publisher: 85 × 0.35 = 29.75
-   - Grant: 65 × 0.10 = 6.5
-
-3. **Sum composite score:**
-   - Total: 41.25 + 29.75 + 6.5 = 77.5
-
-4. **Map to letter grade:**
-   - 77.5 falls in the A range (72.5–82.5)
-
-5. **Apply constraints:**
-   - Floor: Project cannot exceed studio by >2 tiers (A + 2 = AAA ✓ passes)
-   - Ceiling: Project cannot be <highest source -1 tier (AA - 1 = A ✓ passes)
-
-**Final Project Rating: A**
-
-**Output:**
-- Project receives "A" capacity rating
-- Badge/certificate shows: Studio (A), Publisher (AA), Grant (BBB)
-- If independence marker enabled (see Section 5.X): Full code would be "A/I1" (partial independence, publisher-backed with retained creative control)
+**Certificate displays:**
+- Project Rating: A
+- Independence: I1 (Mostly independent)
+- Sources: Studio (A), Publisher (AA), Grant (BBB)
+- Verification: Self-Certified
 
 #### Rating Tier Score Ranges
 
@@ -1617,7 +1587,7 @@ For reference, the numerical score mappings used in calculations:
 | B- | 40–42.5 | 41.25 |
 | C | 0–40 | 30 |
 
-**Note:** These are Version 0.5 defaults pending industry calibration and real-world testing (see Section 7.10 for detailed calibration plan). The methodology is designed to be adjusted based on practical validation and stakeholder feedback.
+**Note:** These are Version 0.6 defaults pending industry calibration and real-world testing (see Section 7.10 for detailed calibration plan). The methodology is designed to be adjusted based on practical validation and stakeholder feedback.
 
 ### 7.9 Verification Tiers
 
@@ -1779,7 +1749,7 @@ The GPCS framework defines WHAT verification tiers are and WHY they matter. Oper
 │                                 │
 │         A / I1                  │
 │   Verified ●●○ • Release        │
-│        v0.5                     │
+│        v0.6                     │
 │                                 │
 │   [QR Code: Verify at           │
 │    gpcs.org/verify/01JH8M3K]    │
@@ -1803,7 +1773,7 @@ The GPCS framework defines WHAT verification tiers are and WHY they matter. Oper
   - LinkedIn profiles confirmed, press releases validated, company registry checked
 - **Stage:** Release
 - **Rated:** 2025-10-15
-- **Version:** v0.5
+- **Version:** v0.6
 - **GPC-ID:** 01JH8M3KQ4W7Z2T5M1N9 (short: 01JH8M3KQ4)
 
 **Implementation Note:** Actual badge designs, QR code infrastructure, and registry interface are planned for post-v1.0 implementation guides.
@@ -1812,7 +1782,7 @@ The GPCS framework defines WHAT verification tiers are and WHY they matter. Oper
 
 ### 7.10 Calibration and Validation Plan
 
-The numeric weights, tier score ranges, and floor/ceiling constraints specified in Section 7.3 are **Version 0.5 defaults representing initial hypotheses**. These will be validated and refined through structured calibration before the v1.0 standard release.
+The numeric weights, tier score ranges, and floor/ceiling constraints specified in Section 7.3 are **Version 0.6 defaults representing initial hypotheses**. These will be validated and refined through structured calibration before the v1.0 standard release.
 
 #### Calibration Methodology
 
@@ -1855,9 +1825,26 @@ The goal is not perfection on first attempt, but a transparent, improvable proce
 
 ## 8. Use Cases
 
-### 8.1 Awards and Showcases
+GPCS is designed primarily as **professional infrastructure for B2B transactions** requiring precise, verifiable classification. The framework serves stakeholders making operational decisions (grant allocation, awards adjudication, publisher due diligence, platform partner segmentation) where resource context matters materially. Consumer-facing applications are possible but secondary.
 
-**Problem:** "Best Indie Game" categories pit solo developer passion projects against well-funded 40-person studio productions, creating unfair competition and community backlash.
+### 8.1 Grant Programmes and Funding Eligibility (Primary Use Case)
+
+**Problem:** Government and institutional grant programmes struggle with unclear eligibility criteria. Terms like "emerging developer" or "independent studio" lack precise definitions, leading to mismatched applicants, difficult adjudication decisions, and grants reaching well-funded teams instead of intended recipients.
+
+**Solution:** Define grant eligibility using GPCS source ratings with transparent thresholds:
+- "Eligible: Projects with C/B/BB-rated studios only" (targets true emerging creators)
+- "Ineligible: Projects with A-tier or higher publisher backing" (ensures grants reach those without major industry support)
+- "Maximum project rating: BBB" (caps total resource backing across all sources)
+
+**Why this works:** Structural criteria (team size, infrastructure, funding sources) are verifiable through public evidence or simple audits. Applicants complete a standardised questionnaire instead of lengthy financial disclosure. Adjudicators evaluate against clear thresholds instead of subjective assessments.
+
+**Implementation pathway:** Grant bodies can pilot GPCS eligibility criteria for a single funding round, measuring whether the framework improves targeting precision, reduces application burden, and simplifies adjudication compared to traditional approaches.
+
+**Benefit:** Clear, verifiable eligibility that directs public funding to intended recipients whilst protecting applicant confidentiality.
+
+### 8.2 Awards and Showcases (Primary Use Case)
+
+**Problem:** "Best Indie Game" categories pit solo developer passion projects against well-funded 40-person studio productions, creating unfair competition and community backlash. Awards bodies struggle to define meaningful categories without transparent criteria.
 
 **Solution:** Create award categories by GPC project rating tiers:
 - Best C/B-Rated Game (solo and small team projects with minimal external support)
@@ -1865,31 +1852,43 @@ The goal is not perfection on first attempt, but a transparent, improvable proce
 - Best A-Rated Game (mid-tier productions with established backing)
 - Best AA/AAA-Rated Game (large-scale productions with substantial resources)
 
-**Benefit:** Fair competition within peer groups based on resource backing, not subjective "indie" definitions. A solo developer rated C competes against other C-rated projects, not against an A-rated 30-person studio with publisher backing.
+**Why this works:** Projects compete against peers with similar resource contexts. A solo developer rated C competes against other C-rated projects, not against an A-rated 30-person studio with publisher backing. Categories reflect verifiable structural criteria, not subjective cultural identity.
 
-### 8.2 Publisher and Investor Scouting
+**Implementation pathway:** Awards programmes can pilot tier-based categories for a single awards cycle, evaluating whether entrants, judges, and community perceive the categories as fair and meaningful.
 
-**Problem:** Publishers and investors struggle to meaningfully segment the market and discover studios at appropriate scales for their portfolio strategies.
+**Benefit:** Fair competition within peer groups, reduced category controversy, and celebration of excellence across production scales.
 
-**Solution:** Filter and search projects by GPC rating and source composition:
-- "Show me BBB-rated projects currently seeking AA publisher support"
-- "Find A-rated self-published projects that exceeded outcome expectations" (punch-above-weight candidates)
-- "Identify B/BB-rated studios with strong track records ready to scale"
+### 8.3 Publisher and Investor Due Diligence (Primary Use Case)
 
-**Benefit:** Structured discovery based on transparent criteria. Publishers can target projects matching their support capabilities; investors can identify studios at inflection points.
+**Problem:** Publishers and investors conduct extensive due diligence on potential partners and portfolio candidates. Each evaluation requires bespoke analysis of team capacity, financial backing, production infrastructure, and growth trajectory. This process is time-intensive and inconsistent across deals.
 
-### 8.3 Grant Programmes and Funding
+**Solution:** GPC ratings provide standardised due diligence infrastructure:
+- **Portfolio segmentation:** "Show me BBB-rated projects currently seeking AA publisher support"
+- **Punch-above-weight identification:** "Find A-rated self-published projects that exceeded outcome expectations" (overperformer candidates for investment)
+- **Growth inflection detection:** "Identify B/BB-rated studios with strong track records ready to scale"
 
-**Problem:** Government and institutional grant programmes struggle with unclear eligibility criteria, leading to mismatched applicants and difficult adjudication decisions.
+**Why this works:** Publishers and investors already perform capacity assessment as part of deal evaluation. GPCS standardises this analysis into a reusable framework, enabling faster initial filtering and comparative analysis across prospects.
 
-**Solution:** Define grant eligibility using GPCS source ratings:
-- "This grant is for projects with C/B/BB-rated studios only" (emerging creators)
-- "Publisher or funder backing at A-tier or above disqualifies applicants" (ensuring grants reach those who need them)
-- "Projects must not exceed BBB rating at time of application" (caps on total resource backing)
+**Implementation pathway:** Publishers or investors can use GPCS internally for portfolio analysis, scouting filters, or pre-screening before full due diligence.
 
-**Benefit:** Clear, verifiable eligibility criteria that reduce application burden and adjudication complexity. Grants reach intended recipients without lengthy financial disclosure requirements.
+**Benefit:** Structured discovery based on transparent criteria. Faster initial assessment, meaningful peer comparison, and reduced due diligence overhead for obvious mismatches.
 
-### 8.4 Industry Analysis and Reporting
+### 8.4 Platform Partner Segmentation (Primary Use Case)
+
+**Problem:** Platform holders (console manufacturers, storefront operators, engine providers) support thousands of developer partners with differentiated programmes. Segmentation decisions are often ad-hoc or based on retroactive success metrics, missing opportunities to provide appropriate support during development.
+
+**Solution:** Use GPC ratings for differentiated partner support:
+- **Onboarding tier:** C/B-rated projects receive foundational support (documentation, basic technical assistance, community access)
+- **Growth tier:** BB/BBB-rated projects receive scaling support (advanced technical resources, marketing consultation, QA partnerships)
+- **Strategic tier:** A/AA/AAA-rated projects receive enterprise support (dedicated technical account managers, co-marketing, platform integration engineering)
+
+**Why this works:** Partner segmentation already exists informally. GPCS formalises the criteria, making segmentation transparent and defensible. Partners understand where they fit and what support to expect.
+
+**Implementation pathway:** Platforms can pilot GPCS segmentation internally for developer programme management, testing whether the tiers align with operational needs and partner expectations.
+
+**Benefit:** Appropriate support allocation based on project scale, transparent segmentation criteria, and efficient resource distribution across partner base.
+
+### 8.5 Industry Analysis and Research (Secondary Use Case)
 
 **Problem:** Industry analysts, researchers, and journalists use inconsistent definitions when segmenting the market, making trend analysis and cross-source comparison impossible.
 
@@ -1901,9 +1900,11 @@ The goal is not perfection on first attempt, but a transparent, improvable proce
 
 **Benefit:** "What percentage of C-rated projects achieve R2+ revenue outcomes?" becomes an answerable research question. Market reports can track how rating tiers correlate with commercial outcomes, development timelines, and platform strategies.
 
-### 8.5 Project Positioning and Communication
+**Caveat:** This requires critical mass adoption. With 50 rated projects, the dataset is too small for meaningful analysis. With 5,000 rated projects, tier-based trend analysis becomes viable.
 
-**Problem:** Studios struggle to position their projects accurately for press, platforms, and players. "Indie" is both overused and meaningless; "AA" is subjective.
+### 8.6 Project Positioning and Communication (Secondary Use Case)
+
+**Problem:** Studios struggle to position their projects accurately for press, platforms, and partners. "Indie" is both overused and meaningless; "AA" is subjective.
 
 **Solution:** GPC project ratings provide:
 - Honest, verifiable context for project scale and backing
@@ -1913,16 +1914,47 @@ The goal is not perfection on first attempt, but a transparent, improvable proce
 
 **Benefit:** A studio can say "This is an A-rated project" and stakeholders immediately understand the resource backing and production context, without needing detailed budget disclosure or subjective labelling debates.
 
-### 8.6 Platform Curation and Discovery
+**Caveat:** This depends on industry recognition. If GPCS is unknown, the rating communicates nothing. Positioning value grows with adoption.
+
+### 8.7 Publisher Portfolio Strategy and Marketing Credibility (Secondary Use Case)
+
+**Problem:** The informal "AAA" label has become so overused that it risks losing meaning. When every major release is marketed as "AAA quality"—or even "AAAA" to signal something beyond AAA—the terminology inflates endlessly without conveying useful information. Publishers with genuinely high-tier productions cannot differentiate themselves from competitors making unsubstantiated claims.
+
+**Key insight:** GPCS operates as B2B infrastructure, separate from consumer marketing. Publishers retain full control over how they market to audiences—"AAA experience," "indie gem," or any other terminology. GPCS provides the verifiable backing behind those claims when stakeholders need evidence.
+
+**What GPCS provides:**
+
+- **Credible backing for marketing claims:** A verified AAA rating provides evidence that a project genuinely operates at that scale, distinguishing it from competitors using the term aspirationally
+- **Protection from terminology inflation:** Rather than adding more letters (AAAA, AAAAA), publishers can point to a stable, defined rating scale with verifiable criteria
+- **Portfolio differentiation:** Publishers can strategically communicate their range—flagship AAA releases, AA portfolio for mid-tier productions, experimental incubator projects at lower tiers—with each tier clearly defined rather than subjectively claimed
+
+**How this works in practice:**
+
+A publisher's marketing team promotes their new release as a "groundbreaking AAA experience." Separately, the project holds a verified `AAA/I3` GPC rating. The marketing language speaks to consumers; the GPC rating speaks to awards bodies evaluating category placement, platform partners allocating support, and press seeking accurate context. Neither constrains the other.
+
+**Benefit:** Publishers gain a credibility tool that supports rather than limits their marketing goals. Verified ratings provide substance behind aspirational claims, whilst informal marketing language remains unconstrained.
+
+### 8.8 Platform Curation and Consumer-Facing Discovery (Potential Future Use)
 
 **Problem:** Digital storefronts struggle to curate and surface games appropriately. Algorithmic recommendations and editorial features lack context about production scale.
 
-**Solution:** Platforms can integrate GPC ratings into:
+**Potential solution:** Platforms could integrate GPC ratings into:
 - Curated collections ("Exceptional C-rated games", "Best AA-rated releases this month")
 - Discovery algorithms (surface C-rated projects to players interested in small-team innovation)
-- Developer programme tiers (offer differentiated support based on project rating)
+- Filtering and search (enable players to browse by production scale)
 
-**Benefit:** Players discover games matching their interests in production context. Platforms can celebrate excellence within peer groups rather than lumping everything into "indie" or "not-indie" buckets.
+**Why this is speculative:** Consumer-facing use requires:
+1. **Player understanding:** Do consumers care about production scale? Or do they simply care whether a game is good?
+2. **Perception risk:** Does labelling a game as "C-rated" create perception of lower quality, despite the framework's intent to be neutral?
+3. **Critical mass:** Store integration only makes sense with thousands of rated titles, not dozens.
+
+**Testing pathway:** This use case should be tested only after concentrated adoption in professional contexts (grants, awards, platform partnerships). Consumer-facing integration may prove unnecessary or counterproductive.
+
+**Alternative framing:** If consumer-facing use proves viable, platforms might translate tiers into simplified language (e.g., "Small Team Production", "Mid-Size Studio", "Major Studio") whilst retaining precise tier classification in backend systems.
+
+---
+
+**Summary:** GPCS is optimised for professional stakeholders making operational decisions based on resource context. The framework may prove most valuable as back-office infrastructure for grants, awards, and partner management, rather than as consumer-facing labelling. Testing will determine which use cases provide genuine value.
 
 ---
 
@@ -2038,9 +2070,41 @@ Projects may receive multiple ratings throughout their development lifecycle (Co
 
 3. **Post-release ratings:** Projects may receive updated ratings post-release (e.g., after major expansions, funding rounds, or structural changes). These exist as "Current Rating" but do not overwrite the Release Rating. Both are displayed in the registry with clear stage labels.
 
-**Badge display:** Ratings include a Stage indicator (Concept / Production / Release / Live) to clarify which development phase the rating represents. Example: `A/I1 • Verified ●●○ • Release • v0.5 • ID: 01JH8M3KQ4`
+**Badge display:** Ratings include a Stage indicator (Concept / Production / Release / Live) to clarify which development phase the rating represents. Example: `A/I1 • Verified ●●○ • Release • v0.6 • ID: 01JH8M3KQ4`
 
 **Practical implication:** A project rated BBB during production that secures additional funding and is re-rated A at release will use the A (Release) rating for public purposes. The BBB (Production) rating remains in the historical record.
+
+#### Development History Model
+
+Projects may receive support from sources that exit before the 1.0 release. GPCS handles this through the Development History Model, which ensures transparency about how projects were actually made whilst accurately reflecting their release state.
+
+**Core principles:**
+
+1. **All development-phase contributions are recorded** in the project certificate's Development History section
+2. **Release rating reflects current state** at 1.0 (ownership, publishing status, active sources)
+3. **Historical contributions are never erased** — they appear in Development History with date ranges
+4. **Both are visible** — the certificate shows the full picture for transparency
+
+**Example:**
+
+A project receives $2M funding from Publisher A during 2022-2024 development. The publisher relationship ends. The studio self-publishes at 1.0 in 2025.
+
+**Certificate shows:**
+- **Release Rating:** A/I0 (self-published)
+- **Development History:** Publisher A (A-tier, 2022-2024)
+- **Context note:** "Received A-tier publisher support during development"
+
+The Release rating (A/I0) is used for awards eligibility, public display, and category placement. The Development History provides full transparency about resources that enabled the project.
+
+**Why this matters:**
+
+- Historical contributions are documented, not erased
+- Current state is accurately reflected for eligibility purposes
+- Full transparency about how the project was actually made
+- Aligns with the "lifecycle-aware" design principle
+- Prevents misleading claims of pure self-funding when substantial external support was received
+
+**Note on evolving ratings:** The same studio can have different independence ratings across projects, or even across a single project's lifecycle. A project that started with publisher involvement (I1) but released self-published (I0) has the canonical Release rating of I0 — the rating reflects the state at launch, not development history. Both states are documented; only the Release rating is canonical.
 
 ### 10.6 Project-Centric, Not Studio-Centric
 
@@ -2098,21 +2162,236 @@ This approach will face criticism. A $1M budget in Warsaw objectively produces m
 
 If the framework achieves widespread adoption and stakeholders request regional cost indexing, this could be revisited in a future version. Current priority is structural simplicity and global consistency.
 
+### 10.8 Adoption Challenges and Mitigation Strategies
+
+This framework acknowledges four significant adoption barriers that will affect its viability. Honesty about these challenges is essential for realistic implementation planning.
+
+#### Challenge 1: Complexity vs. Simplicity
+
+**The Problem:** GPCS proposes seven capacity tiers (AAA, AA, A, BBB, BB, B, C) with optional modifiers, plus four independence markers (I0-I3), plus verification levels, plus lifecycle stages. This is substantially more complex than the existing informal three-tier system (Indie, AA, AAA).
+
+**Why it matters:** Complexity creates adoption friction. Stakeholders must learn the system, explain it to others, and justify the overhead. Simple systems spread faster, even if they are less accurate.
+
+**Mitigation:**
+- **Target professional stakeholders first:** Awards programmes, grant bodies, and platform partner teams already handle complexity in their decision-making. A seven-tier system is trivial compared to evaluating full grant applications or publisher due diligence.
+- **Consumer-facing use is optional:** Public-facing contexts (store pages, marketing materials) can simplify presentation (e.g., "Small Team", "Mid-Size Production", "Large Studio") whilst retaining the precise tier classification in backend systems.
+- **Progressive disclosure:** Basic implementation can use capacity ratings only (AAA-C scale), with independence markers and verification levels added as sophistication increases.
+
+**Realistic assessment:** This framework will not replace casual use of "indie" in everyday discourse, nor should it. The goal is to provide infrastructure for professional contexts where precision matters, not to police informal language.
+
+#### Challenge 2: Participation Incentives
+
+**The Problem:** Studios must invest time to complete the classification questionnaire and potentially disclose information about team size, funding sources, and publisher relationships. What incentive do they have to participate?
+
+**Why it matters:** Voluntary standards fail if stakeholders see no immediate benefit. GPCS cannot succeed if projects simply ignore it.
+
+**Mitigation:**
+- **Pilot in contexts with immediate benefit:** Awards eligibility, grant programme access, and platform partner segmentation provide concrete value. Projects participating in these programmes have clear incentive to classify accurately.
+- **Start concentrated, not diffuse:** Rather than requiring industry-wide adoption, focus on single implementations (one awards programme, one grant body, one platform partner programme) where participation is tied to tangible benefits.
+- **Verification creates competitive advantage:** Projects that can demonstrate Verified or Audited classification gain credibility with publishers, investors, and partners. This creates voluntary incentive beyond mandatory requirements.
+
+**Realistic assessment:** Initial adoption will be driven by specific programme requirements, not organic grassroots uptake. This is acceptable. Standards often begin in concentrated contexts before expanding.
+
+#### Challenge 3: Information Sensitivity
+
+**The Problem:** Even bracketed ranges (e.g., "30-80 staff", "$1M-$5M budget") reveal competitive intelligence. Publishers may not want competitors to know deal structures. Studios may not want to disclose funding situations.
+
+**Why it matters:** If projects cannot participate without exposing sensitive information, they will opt out entirely.
+
+**Mitigation:**
+- **Privacy controls built into the system:** Projects can choose what information is publicly displayed versus confidentially held by the rating authority. For example, a project might publicly display capacity rating (A) whilst keeping publisher identity and exact support services confidential.
+- **Verification tiers provide flexibility:** Unverified ratings require no evidence disclosure. Verified ratings use only public evidence (LinkedIn, press releases, credited titles). Audited ratings involve confidential disclosure to a third-party auditor, not public release.
+- **Aggregated data protects individuals:** When grants, awards, or platforms use GPCS, they see project ratings in aggregate categories, not line-by-line questionnaire responses.
+
+**Realistic assessment:** Some projects will still opt out due to confidentiality concerns. This is acceptable. The framework serves those willing to participate; it does not require universal participation to be valuable.
+
+#### Challenge 4: Network Effects and Critical Mass
+
+**The Problem:** Standards require critical mass to be useful. If only 50 projects have GPC ratings, the framework provides limited value. If 5,000 projects are rated, it becomes essential infrastructure.
+
+**Why it matters:** Early adopters bear costs (learning the system, completing questionnaires) whilst receiving minimal benefit (few peers to compare against, limited industry recognition). This creates a chicken-and-egg problem.
+
+**Mitigation:**
+- **Concentrated launch strategy:** Rather than attempting broad adoption, launch in a single high-visibility context (e.g., one major awards programme) where 100-200 projects classify simultaneously. This creates immediate critical mass within that context.
+- **Tiered rollout:** Phase 1 (awards/grants), Phase 2 (platform partnerships), Phase 3 (public-facing discovery). Each phase builds on the previous adoption base.
+- **Publish aggregate data early:** Even with limited ratings, publishing anonymised tier distribution data ("23% of rated projects are BBB, 15% are A") demonstrates utility for industry research and benchmarking.
+
+**Realistic assessment:** Achieving network effects will take years, not months. Version 0.6 is designed for concentrated pilot implementation, not industry-wide transformation. Success means 500-1,000 projects rated within specific programmes, not tens of thousands across the entire industry.
+
+#### Alternative Outcome: B2B Infrastructure, Not Consumer-Facing Standard
+
+**Honest possibility:** The framework may prove more valuable as back-office infrastructure for professional transactions (grant eligibility, publisher due diligence, awards adjudication, platform partner segmentation) than as a consumer-facing classification system visible on store pages and marketing materials.
+
+**Why this matters:** If GPCS becomes standard for grants and awards but never achieves mass public recognition, that is still a successful outcome. The value lies in providing precise, verifiable classification for stakeholders who need it, not in replacing casual discourse or consumer-facing labels.
+
+**Testing will determine optimal use cases.** Version 0.6 is designed to discover where the framework provides most value, not to prescribe a single adoption path.
+
 ---
 
-## 11. Governance & Evolution
+## 11. Testing and Validation
 
-### 11.1 How Standards Gain Authority
+Real-world implementation is essential to validate the assumptions underlying GPCS. This section outlines the testing approach, expected pilot contexts, and commitment to iteration based on evidence.
+
+### 11.1 Why Testing Matters
+
+**Core principle:** No classification framework is correct in theory alone. The methodology must be tested against real projects, real stakeholder needs, and real operational constraints.
+
+**What testing will validate:**
+- **Tier threshold accuracy:** Are the team size brackets (30-80 for A, 15-30 for BBB, etc.) calibrated correctly? Do projects at boundary conditions feel correctly classified?
+- **Combination methodology fairness:** Does the weighting formula produce ratings that stakeholders perceive as accurate? Are there edge cases where the formula breaks down?
+- **Verification feasibility:** Can projects actually provide the evidence required for Verified status? Is Audited verification too burdensome or appropriately rigorous?
+- **Adoption friction:** How much time and effort does classification actually require? What questions cause confusion or resistance?
+- **Stakeholder value:** Do awards programmes, grant bodies, and platform teams find the classifications useful? Does the system solve the problems it claims to address?
+
+**What testing will surface:**
+- **Unexpected edge cases:** Project structures not anticipated in the framework design (e.g., distributed co-development models, unusual funding arrangements, hybrid publisher relationships)
+- **Operational challenges:** Registry management overhead, dispute resolution processes, auditor availability, renewal burden
+- **Cultural resistance:** Terminology objections, perception of hierarchy, "fake indie" discourse spillover
+- **Unintended consequences:** Gaming the system, perverse incentives, classification inflation
+
+### 11.2 Proposed Testing Contexts
+
+#### Phase 1: Awards Programme Pilot (Primary Testing Ground)
+
+**Context:** Implement GPCS as the classification system for an awards programme, requiring all entrants to classify their projects.
+
+**What this tests:**
+- **Volume:** 100-300 project submissions provide statistical diversity across tiers
+- **Classification process:** Real studios completing questionnaires reveal usability issues, ambiguous questions, and missing edge cases
+- **Category fairness:** Do the resulting award categories feel balanced? Are projects competing against true peers?
+- **Public perception:** How do developers, press, and players react to tier-based categories?
+
+**Expected outcomes:**
+- Tier threshold refinements based on submission distribution (e.g., if 40% of projects cluster at BBB/A boundary, thresholds may need adjustment)
+- Questionnaire clarifications based on common confusion points
+- Edge case documentation for unusual project structures
+- Calibration data for v1.0 methodology
+
+**Timeline:** 6-12 months from launch to post-awards analysis
+
+#### Phase 2: Grant Programme Collaboration (Eligibility Testing)
+
+**Context:** Partner with a grant programme to use GPCS source ratings for eligibility criteria (e.g., "eligible: C/B/BB studios only, ineligible: projects with A+ publisher backing").
+
+**What this tests:**
+- **Eligibility precision:** Does the framework successfully target the intended recipient group?
+- **Application burden:** Do applicants find classification easier or harder than traditional financial disclosure?
+- **Verification requirements:** What verification level is appropriate for grant stakes? (Verified? Audited?)
+- **Adjudication efficiency:** Does GPCS reduce reviewer workload compared to traditional eligibility evaluation?
+
+**Expected outcomes:**
+- Refinement of grant-specific guidance (what tiers qualify for "emerging developer" grants?)
+- Verification level recommendations by grant size
+- Privacy controls testing (what information can be public vs. confidential?)
+
+**Timeline:** 12-18 months, aligned with grant programme cycles
+
+#### Phase 3: Platform Partner Programme (Internal Segmentation Testing)
+
+**Context:** Use GPCS ratings internally within a platform partner programme to segment developers for differentiated support (e.g., C/B projects receive onboarding support, A/AA projects receive advanced technical resources).
+
+**What this tests:**
+- **Segmentation utility:** Do the tiers align with platform support needs?
+- **Developer perception:** Do studios accept tier-based differentiation, or does it create resentment?
+- **Operational overhead:** Can platform teams manage classification as part of partner onboarding?
+- **Privacy and confidentiality:** What information must remain internal vs. public?
+
+**Expected outcomes:**
+- Partner segmentation best practices
+- Internal-use-only classification guidance
+- Developer relations insights (how to communicate tier-based differentiation sensitively)
+
+**Timeline:** 18-24 months, contingent on partner interest
+
+### 11.3 Data Collection and Analysis
+
+**Quantitative data:**
+- Tier distribution (what % of projects fall into each tier?)
+- Boundary clustering (are projects evenly distributed or clustered at thresholds?)
+- Verification uptake (what % choose Unverified / Verified / Audited?)
+- Time-to-complete (how long does classification actually take?)
+- Dispute frequency (how often do projects contest ratings?)
+
+**Qualitative feedback:**
+- Stakeholder interviews (awards organisers, grant reviewers, platform teams)
+- Developer feedback surveys (post-classification experience)
+- Press and community sentiment analysis
+- Edge case documentation (unusual projects that challenged the framework)
+
+**Publication commitment:**
+- Anonymised aggregate data published quarterly during pilot phases
+- Post-pilot analysis report (lessons learned, methodology adjustments, recommendations)
+- Open feedback channels (GitHub issues, community forums, direct contact)
+
+### 11.4 Iteration and Refinement Commitment
+
+**Version 0.6 is explicitly experimental.** The framework will evolve based on implementation evidence.
+
+**Expected adjustments:**
+- **Tier thresholds:** Team size brackets, budget ranges, infrastructure definitions may shift based on real project distribution
+- **Weighting methodology:** Source combination formulas may be refined if edge cases produce counterintuitive results
+- **Verification standards:** Evidence requirements may be relaxed or tightened based on feasibility and fraud risk
+- **Independence markers:** I0-I3 definitions may be clarified based on ambiguous publisher relationships
+- **Questionnaire design:** Questions may be reworded, added, or removed based on completion difficulty
+
+**Transparency principle:** All methodology changes will be documented publicly with rationale, supporting data, and impact analysis (how many existing ratings would change?).
+
+**Backward compatibility:** Ratings issued under v0.5 will remain valid and grandfathered. Projects can optionally re-rate under future versions. See Section 12.3 for details.
+
+### 11.5 Success Criteria for v1.0 Transition
+
+Version 1.0 will be released when the following conditions are met:
+
+**Minimum testing threshold:**
+- ≥200 projects classified across pilot contexts
+- ≥2 full implementation cycles (e.g., two awards programme cycles, or one awards + one grant programme)
+- ≥50 projects at Verified or Audited status (demonstrates verification process viability)
+
+**Methodology stability:**
+- <10% of projects would shift tiers under proposed v1.0 methodology vs. v0.6 methodology
+- Tier thresholds validated against real project distribution
+- Edge case handling documented for 90%+ of submitted project structures
+
+**Stakeholder validation:**
+- Positive feedback from ≥2 pilot implementing organisations (awards, grants, platforms)
+- Developer feedback survey shows >70% satisfaction with classification process
+- No critical methodology flaws identified that require breaking changes
+
+**Governance readiness:**
+- Public changelog and version control operational
+- Dispute resolution process tested with ≥5 real disputes
+- Auditor accreditation programme operational with ≥3 approved auditors
+
+**Timeline:** Expected 18-36 months from v0.6 publication to v1.0 release.
+
+### 11.6 Contact for Pilot Partnerships and Feedback
+
+**The author welcomes:**
+- **Pilot partnerships:** Awards programmes, grant bodies, platforms, or publishers interested in testing GPCS implementation
+- **Critique and feedback:** Researchers, developers, or industry stakeholders who identify flaws, edge cases, or alternative approaches
+- **Methodology proposals:** Suggestions for threshold adjustments, weighting refinements, or new classification dimensions
+
+**Contact information:**
+https://koldfu5ion.github.io/gpcs/
+
+**Community contribution:**
+GPCS development will be conducted openly. Feedback, proposals, and pilot data will be shared publicly (with appropriate anonymisation) to enable community review and collaborative refinement.
+
+---
+
+## 12. Governance & Evolution
+
+### 12.1 How Standards Gain Authority
 
 Standards are not granted authority; they earn it through adoption. The ESRB (Entertainment Software Rating Board) did not begin with legal authority. It was created by the industry to self-regulate, and became authoritative because retailers and platform holders *chose* to require it. Similarly, PEGI (Pan European Game Information) became the de facto European standard not through legislation, but through voluntary adoption by industry stakeholders who found it useful.
 
 GPCS follows this model. The framework becomes valuable when projects self-rate, when awards bodies use GPC ratings for categories, when grant programmes reference GPCS for eligibility, and when publishers and platforms filter by GPC ratings. Each adoption makes the next one easier, creating network effects that compound over time.
 
-### 11.2 Current Governance
+### 12.2 Current Governance
 
 The GPCS is maintained by its creator as an open standard. The framework documentation is publicly available, and feedback is welcomed.
 
-### 11.3 Evolution Process and Decision Mechanics
+### 12.3 Evolution Process and Decision Mechanics
 
 The framework will evolve as the industry changes. This section outlines the concrete mechanics for proposing, reviewing, and implementing changes.
 
@@ -2170,7 +2449,7 @@ Projects may dispute ratings or verification decisions within **30 days** of iss
 
 #### Decision Authority (Current: Single Maintainer)
 
-**Version 0.5 governance:**
+**Version 0.6 governance:**
 - Creator (Devon Stanton) reviews proposals and makes final decisions
 - Community feedback weighted heavily
 - Transparency: all decisions documented publicly with rationale
@@ -2239,6 +2518,29 @@ Projects may dispute ratings or verification decisions within **30 days** of iss
 - **New features**: Independence marker, co-dev handling, verification tiers
 - **Clarifications**: Documentation improvements with no methodology impact
 
+#### Changelog: Version 0.6.0 (January 2026)
+
+**New content:**
+- Added Section 3.6: "How GPCS Addresses Each Problem" — bridging table mapping each problem to its GPCS solution
+- Added Section 8.7: Publisher Portfolio Strategy and Marketing Credibility — addressing how GPCS supports rather than limits publisher marketing goals
+- Added "A Note for Publishers" subsection in Implementation Brief — clarifying that GPCS is B2B infrastructure, not consumer marketing language
+- Added "Quick Start" reference at beginning of Section 7 directing readers to the self-rating form
+- Updated Acknowledgments section with named reviewer credits
+- Replaced all placeholder contact URLs with https://koldfu5ion.github.io/gpcs/
+
+**Clarifications:**
+- Emphasised distinction between B2B classification infrastructure and consumer-facing marketing terminology
+- Addressed concern that GPCS could be perceived as limiting publisher aspirational marketing (e.g., "AAA", "AAAA" claims)
+- Clarified that publishers gain credibility tools and portfolio differentiation rather than marketing constraints
+- Consolidated Sections 5-6 cross-references to reduce repetition
+- Reframed "What This Is NOT" section as "Scope and Intent" with more confident tone
+
+**No methodology changes:** Tier definitions, scoring constants, and combination formulas remain unchanged from v0.5.
+
+**Contributors:** Guy Cunis (publisher incentives feedback), Maxim Somoleynko (terminology inflation observations), Sami Hayfal (adoption challenge analysis)
+
+---
+
 #### Example Changelog Entry (Hypothetical v0.5)
 
 **Version 0.5.0 - July 2026**
@@ -2263,7 +2565,7 @@ Projects may dispute ratings or verification decisions within **30 days** of iss
 
 ---
 
-### 11.4 Future Governance Options
+### 12.4 Future Governance Options
 
 As adoption grows, governance may evolve to include:
 
@@ -2275,48 +2577,94 @@ The priority is adoption first, formalised governance second. Governance overhea
 
 ---
 
-## 12. Call to Adoption
+## 13. Call to Adoption
 
-The GPCS is available for adoption by:
+GPCS is designed as infrastructure for stakeholders who need precise, verifiable classification. The framework is not a finished standard demanding immediate adoption, but rather a comprehensive proposal inviting experimental implementation, testing, and feedback.
 
-### Platforms and Engine Providers
-- Integrate GPC project ratings into game pages and discovery systems
-- Use ratings for developer programme segmentation and differentiated support
-- Enable analytics and reporting by rating tier
-- Surface exceptional projects within peer rating groups
+**Interested stakeholders are invited to:**
 
-### Awards and Showcases
-- Create fair competition categories by GPC rating tier (C/B, BB/BBB, A, AA/AAA)
-- Reduce community backlash about mismatched entries
-- Celebrate excellence within peer groups based on resource context
+### Test Implementation in Pilot Contexts
 
-### Publishers and Investors
-- Filter and discover projects by rating and source composition
-- Benchmark portfolio performance by rating tier
-- Identify studios at inflection points (punch-above-weight BBB-rated projects with strong outcomes)
-- Make data-driven signing and investment decisions
+**Awards and showcases:**
+Consider using GPC rating tiers for competition categories in a single awards cycle. Test whether tier-based categories (C/B, BB/BBB, A, AA/AAA) produce fairer competition and reduce mismatched entries. Evaluate developer and community response.
 
-### Grant Programmes and Funding Bodies
-- Define clear, verifiable eligibility criteria using GPCS source ratings
-- Cap total project resources to ensure grants reach intended recipients
-- Reduce application burden and adjudication complexity
-- Track grant impact by rating tier progression
+**Grant programmes and funding bodies:**
+Consider using GPCS source ratings to define eligibility criteria for one funding round. Test whether the framework reduces application burden, improves targeting precision, and simplifies adjudication compared to traditional financial disclosure.
 
-### Press and Analysts
-- Use consistent GPC ratings terminology in coverage and analysis
-- Enable meaningful peer-group comparison
-- Track industry trends by rating tier distribution and outcomes
-- Improve market segmentation in research and reporting
+**Platforms and publishers:**
+Consider using GPC ratings internally for developer programme segmentation, portfolio benchmarking, or scouting filters. Test whether the classifications align with your operational needs and provide actionable insights.
 
-### Studios and Developers
-- Self-rate projects to establish transparent positioning
-- Benchmark against true peer projects based on resource context
-- Track growth trajectory across multiple projects
-- Communicate credibly to partners, press, platforms, and players without budget disclosure
+### Provide Feedback and Critique
+
+**The author welcomes critical engagement:**
+- **Methodology challenges:** Identify edge cases, flawed assumptions, or counterintuitive outcomes in the rating system
+- **Threshold concerns:** Propose adjustments to team size brackets, budget ranges, or tier definitions based on industry evidence
+- **Implementation barriers:** Surface operational challenges, privacy concerns, or adoption friction that the framework does not adequately address
+- **Alternative approaches:** Suggest competing frameworks or modifications that better serve industry needs
+
+**Honest critique improves the framework.** Version 0.6 is explicitly a proposal, not a decree. If critical review reveals fundamental flaws, those findings are valuable.
+
+### Participate in Phased Rollout
+
+**Phase 1 (2026-2027): Concentrated pilot testing**
+- Awards programme implementation (primary testing ground)
+- Grant programme eligibility testing (targeted context)
+- Platform partner segmentation (internal use case validation)
+
+**Phase 2 (2028+): Expanded adoption (contingent on Phase 1 success)**
+- Multi-platform integration (if pilot data validates utility)
+- Press and analyst adoption (if industry recognition grows)
+- Public-facing discovery (if consumer-facing use proves valuable)
+
+**Success is not guaranteed.** The framework may prove most valuable in limited contexts (grants, awards) rather than industry-wide. Testing will determine optimal use cases.
+
+### Potential Adoption Paths for Stakeholders
+
+**Studios and developers:**
+Self-rate projects voluntarily to establish transparent positioning. Use GPC ratings when applying for grants, awards, or platform programmes that recognise the framework. Track growth trajectory across multiple projects.
+
+**Press and analysts:**
+Adopt GPC ratings terminology when covering projects that have classified themselves. Use tier-based segmentation for market analysis and trend reporting when sufficient data exists.
+
+**Research community:**
+Use GPCS data (when available) for industry studies, production scale analysis, and outcome correlation research. Contribute findings back to framework refinement.
+
+### Scope and Intent
+
+**GPCS is infrastructure for stakeholders who need precision.** It serves professional contexts—grants, awards, platform partnerships, publisher due diligence—where verifiable classification provides operational value.
+
+**GPCS complements informal language, it doesn't replace it.** Developers will continue to use "indie" casually, and that's appropriate. The framework provides precision when precision matters; everyday discourse remains unchanged.
+
+**GPCS is designed to evolve.** Version 0.6 is a comprehensive proposal, not a final standard. Real-world implementation will surface refinements, and those refinements will strengthen the framework.
+
+### Contact and Engagement
+
+**Pilot partnerships:**
+Interested in implementing GPCS in your awards programme, grant body, platform programme, or organisation? Contact the author to discuss pilot structure, data sharing, and collaborative refinement.
+
+**Feedback and proposals:**
+Submit critiques, edge cases, methodology proposals, or alternative frameworks via https://koldfu5ion.github.io/gpcs/
+
+**Community development:**
+GPCS development will be conducted openly. Pilot data, feedback summaries, and methodology adjustments will be shared publicly (with appropriate anonymisation) to enable community review.
+
+**The goal is not adoption for its own sake.** The goal is to discover whether this framework solves real problems for real stakeholders. If testing reveals that it does not, that finding is equally valuable.
 
 ---
 
-## 13. References
+## 14. Acknowledgments
+
+The author thanks early reviewers for critical feedback that shaped the adoption framing, challenge acknowledgment, and testing approach in version 0.6. Constructive critique identifying adoption barriers and methodology concerns has been essential to producing a realistic proposal rather than an overconfident prescription.
+
+**Guy Cunis** — For identifying the omission around publisher marketing incentives and suggesting that GPCS should demonstrate how it *supports* rather than limits publisher goals. His feedback shaped the new section on publisher portfolio strategy and the clarification that GPCS is B2B infrastructure, not consumer marketing language.
+
+**Maxim Somoleynko** — For extensive section-by-section review, raising concerns about complexity and consumer adoption, and providing specific technical suggestions including team size tier refinements and financial scale considerations. His observation about "AAAA" terminology inflation reinforced the case for a formal classification system that protects against endless label escalation.
+
+**Sami Hayfal** — For rigorous critical feedback questioning whether the problem being solved is severe enough to warrant adoption, highlighting complexity as a barrier to practical implementation, and stress-testing the value proposition across different stakeholder groups. His honest assessment that adoption potential is "extremely low" without addressing complexity concerns informed the framework's emphasis on concentrated pilot testing rather than broad rollout.
+
+---
+
+## 15. References
 
 ### Industry Data and Market Reports
 

@@ -18,6 +18,46 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ---
 
+## [0.6.0] - 2026-01-22
+
+### Added
+
+#### Publisher Marketing & B2B Infrastructure Clarity
+- **Section 8.7: Publisher Portfolio Strategy and Marketing Credibility** — New use case addressing how GPCS supports rather than limits publisher marketing goals. Explains that GPCS is B2B infrastructure while consumer-facing marketing remains publisher-controlled.
+- **"A Note for Publishers" in Implementation Brief** — Clarifies that GPCS provides credible backing for marketing claims without prescribing consumer-facing language.
+- **Section 3.6: "How GPCS Addresses Each Problem"** — New bridging table mapping each of the 6 identified problems to their specific GPCS solutions, improving document flow from problem to framework.
+
+#### Usability Improvements
+- **"Quick Start" reference in Section 7** — Directs readers to the self-rating form (Section 7.8) first, before methodology explanation.
+- **Consolidated Section 5-6 cross-references** — Clearer distinction between "what gets rated" (Section 5) and "how it's rated" (Section 6).
+
+#### Acknowledgments
+- **Named reviewer credits**: Guy Cunis (publisher incentives feedback), Maxim Somoleynko (terminology inflation observations), Sami Hayfal (adoption challenge analysis)
+
+### Changed
+
+#### Version Updates
+- Version number updated from 0.5.0 to 0.6.0 throughout document
+- Date updated to January 2026
+- All badge examples and version references updated (v0.5 → v0.6)
+- Citation format updated with new version and URL
+
+#### Tone & Framing Improvements
+- **"What This Is NOT" → "Scope and Intent"** — Reframed from defensive disclaimers to confident positioning
+- **Section 8.7 "Clarification" → "Key insight"** — Shifted from defensive to positive framing
+- **Implementation Brief publisher note** — Leads with value proposition rather than limitations
+
+#### Contact Information
+- Replaced all placeholder URLs with https://koldfu5ion.github.io/gpcs/
+
+### Contributors
+Guy Cunis, Maxim Somoleynko, Sami Hayfal — Critical feedback that shaped publisher positioning, terminology inflation concerns, and adoption challenge analysis.
+
+### No Methodology Changes
+Tier definitions, scoring constants, and combination formulas remain unchanged from v0.5.
+
+---
+
 ## [0.5.0] - 2025-12-15
 
 ### Major Changes: Publication-Ready Revision
